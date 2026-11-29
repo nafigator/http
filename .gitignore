@@ -19,9 +19,6 @@
 # Output of cover.out parsing
 cover.html
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
-
 # Go workspace file
 go.work
 
